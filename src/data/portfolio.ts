@@ -1,3 +1,6 @@
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+export const assetPath = (path: string) => `${BASE_PATH}${path}`;
+
 export interface ProjectItem {
   id: string;
   index: string;
@@ -52,8 +55,8 @@ export const PROFILE = {
   firstName: "Khorn",
   lastName: "Chitra",
   monogram: "KC",
-  avatar: "/images/khorn-chitra-portrait.jpg",
-  logoAvatar: "/images/profile-logo.png",
+  avatar: assetPath("/images/khorn-chitra-portrait.jpg"),
+  logoAvatar: assetPath("/images/profile-logo.png"),
   role: "Creative Web Developer & Aspiring Software Engineer",
   tagline: "Engineering interactive web stories with craft, motion, and clarity.",
   location: "Cambodia",
@@ -102,7 +105,7 @@ export const PROJECTS: ProjectItem[] = [
     inkOnAccent: "#16212A",
     metricLabel: "Workflow",
     metricValue: "Inbound · Outbound",
-    image: "/images/wms-smart-tracker.jpg",
+    image: assetPath("/images/wms-smart-tracker.jpg"),
     repoUrl: "#add-github-link",
     liveUrl: "#add-live-link",
   },
@@ -126,7 +129,7 @@ export const PROJECTS: ProjectItem[] = [
     inkOnAccent: "#2A1B14",
     metricLabel: "Modules",
     metricValue: "5 Core Views",
-    image: "/images/nary-restaurant.jpg",
+    image: assetPath("/images/nary-restaurant.jpg"),
     repoUrl: "#add-github-link",
     liveUrl: "#add-live-link",
   },
@@ -150,7 +153,7 @@ export const PROJECTS: ProjectItem[] = [
     inkOnAccent: "#1D1B2A",
     metricLabel: "Architecture",
     metricValue: "React + Express",
-    image: "/images/budget-tracker.jpg",
+    image: assetPath("/images/budget-tracker.jpg"),
     repoUrl: "#add-github-link",
     liveUrl: "#add-live-link",
   },
@@ -174,7 +177,7 @@ export const PROJECTS: ProjectItem[] = [
     inkOnAccent: "#17241D",
     metricLabel: "Focus",
     metricValue: "Editorial & Motion",
-    image: "/images/trafederline-blog.jpg",
+    image: assetPath("/images/trafederline-blog.jpg"),
     repoUrl: "#add-github-link",
     liveUrl: "#add-live-link",
   },
@@ -198,7 +201,7 @@ export const PROJECTS: ProjectItem[] = [
     inkOnAccent: "#291F12",
     metricLabel: "Sections",
     metricValue: "6 Interactive Views",
-    image: "/images/portfolio-v1.jpg",
+    image: assetPath("/images/portfolio-v1.jpg"),
     repoUrl: "#add-github-link",
     liveUrl: "#add-live-link",
   },
@@ -333,7 +336,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       },
       {
         name: "Lenis",
-        logo: "/images/lenis-logo.svg",
+        logo: assetPath("/images/lenis-logo.svg"),
         short: "LN",
       },
     ],
@@ -430,12 +433,12 @@ export const SKILL_GROUPS: SkillGroup[] = [
       },
       {
         name: "Claude",
-        logo: "/images/claude-logo.svg",
+        logo: assetPath("/images/claude-logo.svg"),
         short: "CL",
       },
       {
         name: "ChatGPT",
-        logo: "/images/chatgpt-logo.svg",
+        logo: assetPath("/images/chatgpt-logo.svg"),
         short: "GP",
       },
     ],
@@ -469,7 +472,7 @@ export const VIDEO_REELS: VideoReelItem[] = [
     subtitle: "Interactive Portfolio Experience",
     tag: "Completed Build",
     accent: "#7DA3BB",
-    src: "/videos/reel-01.mp4",
+    src: assetPath("/videos/reel-01.mp4"),
   },
   {
     id: "reel-02",
@@ -478,7 +481,7 @@ export const VIDEO_REELS: VideoReelItem[] = [
     subtitle: "Scroll & Kinetic Typography",
     tag: "Completed Build",
     accent: "#DDAD95",
-    src: "/videos/reel-02.mp4",
+    src: assetPath("/videos/reel-02.mp4"),
   },
   {
     id: "reel-03",
@@ -487,7 +490,7 @@ export const VIDEO_REELS: VideoReelItem[] = [
     subtitle: "Creative Frontend & 3D Flow",
     tag: "Completed Build",
     accent: "#B0AEC6",
-    src: "/videos/reel-03.mp4",
+    src: assetPath("/videos/reel-03.mp4"),
   },
   {
     id: "reel-04",
@@ -496,6 +499,6 @@ export const VIDEO_REELS: VideoReelItem[] = [
     subtitle: "Editorial Visual Storytelling",
     tag: "Completed Build",
     accent: "#9EB7A8",
-    src: "/videos/reel-04.mp4",
+    src: assetPath("/videos/reel-04.mp4"),
   },
 ];

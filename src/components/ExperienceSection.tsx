@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Award, Briefcase, GraduationCap } from "lucide-react";
-import { EXPERIENCES, PROFILE, SKILL_GROUPS } from "@/data/portfolio";
+import { assetPath, EXPERIENCES, PROFILE, SKILL_GROUPS } from "@/data/portfolio";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -211,7 +211,7 @@ export default function ExperienceSection() {
         >
           <img
             ref={portalImgRef}
-            src="/images/coastal-dawn-backdrop.jpg"
+            src={assetPath("/images/coastal-dawn-backdrop.jpg")}
             alt="Coastal dawn horizon backdrop"
             className="h-full w-full object-cover will-change-transform"
           />

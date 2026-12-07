@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   description:
     "Editorial scroll-story portfolio of Khorn Chitra, IT student and aspiring Creative Web Developer from Cambodia. Next.js, TypeScript, GSAP, Three.js, C/C++/C#.",
   icons: {
-    icon: "/images/profile-logo.png",
+    icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/profile-logo.png`,
   },
 };
 
